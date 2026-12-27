@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mélodie A. Moreau — fragmentos de uma vida comum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--cherry:#941d38;--cherry-dark:#74142b;--butter:#f4e6a7;--paper:#f4eddf;--ink:#3e2927;--pink:#d99a98}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cherry);color:var(--butter);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+a{color:inherit}.topline{display:flex;justify-content:space-between;gap:15px;padding:18px 4vw;border-bottom:1px solid #e9d99a55;font:10px "DM Mono",monospace;letter-spacing:.16em;text-transform:uppercase}
+.hero{padding:34px 5vw 24px;position:relative;min-height:410px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.eyebrow{font:10px "DM Mono",monospace;letter-spacing:.23em;text-transform:uppercase;margin-bottom:8px}
+h1{font:clamp(4.3rem,12vw,10rem)/.92 "Great Vibes",cursive;font-weight:400;margin:0;color:var(--butter);text-shadow:0 3px 0 #6c1027}
+.tagline{font:italic 17px "Playfair Display",serif;margin:16px 0 22px}
+.hero-note{position:absolute;font:italic 14px "Playfair Display",serif;max-width:140px;line-height:1.3}
+.note-left{left:7%;top:45%;transform:rotate(-9deg)}.note-right{right:7%;bottom:22%;transform:rotate(7deg)}
+.nav{display:flex;justify-content:center;gap:30px;padding:14px;border-top:1px solid #e9d99a55;border-bottom:1px solid #e9d99a55;font:10px "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase}
+.nav a{text-decoration:none}.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+main{max-width:1180px;margin:auto;padding:48px 5vw 80px}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:25px}
+.section-head h2{font:italic 36px "Playfair Display",serif;font-weight:500;margin:0}.section-head span{font:10px "DM Mono",monospace;letter-spacing:.12em}
+.collage{display:grid;grid-template-columns:1.05fr .8fr 1fr;grid-template-rows:250px 210px 245px;gap:18px;align-items:stretch}
+.post{position:relative;min-width:0;color:var(--ink);background:var(--paper);padding:10px 10px 14px;box-shadow:0 9px 22px #4d0e2040;transform:rotate(var(--r,0deg));transition:transform .25s,box-shadow .25s}
+.post:hover{transform:rotate(0) translateY(-5px);box-shadow:0 14px 30px #4d0e2055;z-index:2}
+.post img{width:100%;height:calc(100% - 38px);object-fit:cover;display:block;filter:saturate(.82) contrast(.96)}
+.post figcaption{font:italic 14px "Playfair Display",serif;padding:8px 3px 0}
+.post .date{position:absolute;right:14px;bottom:15px;font:8px "DM Mono",monospace;opacity:.65}
+.p1{grid-column:1/3;grid-row:1/2;--r:-1deg}.p2{grid-column:3;grid-row:1/3;--r:1.5deg}.p3{grid-column:1;grid-row:2/4;--r:1.2deg}.p4{grid-column:2;grid-row:2;--r:-1.8deg}.p5{grid-column:2/4;grid-row:3;--r:.7deg}
+.quote{background:var(--butter);color:var(--cherry-dark);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font:italic clamp(20px,3vw,32px)/1.25 "Playfair Display",serif;transform:rotate(-1deg)}
+.caption{font:italic 15px "Playfair Display",serif;line-height:1.5;color:#f8e9b7;max-width:520px;margin:40px auto 55px;text-align:center}
+.lower{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid #e9d99a66;padding-top:28px}
+.panel h3{font:italic 25px "Playfair Display",serif;font-weight:500;margin:0 0 15px}
+.panel p{font-size:13px;line-height:1.7;color:#f8e9c5}
+button{cursor:pointer;border:1px solid var(--butter);background:transparent;color:var(--butter);padding:10px 14px;font:10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+button:hover{background:var(--butter);color:var(--cherry)}
+.interaction{background:#7e1830;padding:18px;margin-top:16px}
+.interaction label{display:block;font:10px "DM Mono",monospace;letter-spacing:.1em;margin:12px 0 6px}
+input,textarea{width:100%;padding:11px;background:#f7eedf;border:0;color:#392523;font:13px "DM Sans",sans-serif}
+textarea{min-height:75px;resize:vertical}.comments{margin-top:13px}.comment{border-top:1px solid #f4e6a744;padding:10px 0;font-size:12px}.comment strong{font:italic 15px "Playfair Display",serif}
+footer{text-align:center;border-top:1px solid #e9d99a55;padding:24px;font:10px "DM Mono",monospace;letter-spacing:.12em}
+.stamp{display:inline-block;border:1px solid var(--butter);border-radius:50%;padding:15px 12px;font:italic 12px "Playfair Display",serif;transform:rotate(9deg)}
+
+.admin-entry{position:fixed;right:14px;bottom:14px;z-index:20;background:var(--butter);color:var(--cherry);border:0;box-shadow:0 4px 18px #3b071b55}
+.admin-panel{display:none;position:fixed;inset:0;z-index:30;background:#260711dd;overflow:auto;padding:22px}
+.admin-card{max-width:760px;margin:30px auto;background:var(--paper);color:var(--ink);padding:24px;box-shadow:0 15px 50px #16030a88}
+.admin-card h2,.admin-card h3{font-family:"Playfair Display",serif}
+.admin-card label{display:block;margin:12px 0 5px;font:11px "DM Mono",monospace;letter-spacing:.08em}
+.admin-card input,.admin-card textarea{border:1px solid #c9b9a5;background:#fffdf8;color:#392523}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.admin-card button{border-color:var(--cherry);color:var(--cherry)}
+.admin-card button:hover{background:var(--cherry);color:white}
+.admin-close{float:right}
+.admin-help{font-size:12px;line-height:1.6;color:#705b52}
+#newPosts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:15px}
+#newPosts figure{margin:0;background:#fff;padding:7px;box-shadow:0 3px 12px #0002}
+#newPosts img{width:100%;height:110px;object-fit:cover}
+#newPosts button{margin-top:7px;padding:6px;font-size:9px}
+@media(max-width:600px){.admin-panel{padding:8px}.admin-card{margin:12px auto;padding:16px}}
+
+@media(max-width:700px){.topline{font-size:8px}.hero{min-height:340px;padding:35px 12px}.note-left{left:2%;top:15%;font-size:11px}.note-right{right:2%;bottom:12%;font-size:11px}.nav{gap:15px;font-size:8px;flex-wrap:wrap}main{padding:35px 5vw 55px}.collage{grid-template-columns:1fr 1fr;grid-template-rows:190px 210px 180px 190px;gap:12px}.p1{grid-column:1/3;grid-row:1}.p2{grid-column:2;grid-row:2/4}.p3{grid-column:1;grid-row:2/4}.p4{grid-column:1;grid-row:4}.p5{grid-column:2;grid-row:4}.post{padding:7px 7px 10px}.post figcaption{font-size:12px}.post .date{font-size:7px;bottom:11px}.lower{grid-template-columns:1fr}.section-head h2{font-size:29px}}
+
+/* Modo de edição visual */
+.author-toolbar{display:none;position:sticky;top:0;z-index:25;background:var(--butter);color:var(--cherry-dark);padding:12px 4vw;box-shadow:0 4px 18px #3b071b55;font:10px "DM Mono",monospace}
+.author-toolbar.active{display:block}
+.toolbar-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.author-toolbar button,.author-login button{border-color:var(--cherry);color:var(--cherry);padding:8px 10px}
+.author-toolbar button:hover,.author-login button:hover{background:var(--cherry);color:white}
+.author-toolbar label{display:flex;align-items:center;gap:6px}
+.author-toolbar select,.author-toolbar input[type=text]{max-width:140px;padding:7px;border:1px solid #bda98c;background:#fffdf8;color:#392523}
+.author-login{display:none;position:fixed;inset:0;z-index:40;background:#260711dd;align-items:center;justify-content:center;padding:18px}
+.author-login.open{display:flex}.login-box{width:min(420px,100%);background:var(--paper);color:var(--ink);padding:24px;box-shadow:0 15px 50px #16030a88}
+.login-box h2{font:italic 28px "Playfair Display",serif;margin:0 0 8px}.login-box label{display:block;font:10px "DM Mono",monospace;margin:14px 0 6px}.login-box input{border:1px solid #c9b9a5}
+body.author-mode [data-editable]{outline:1px dashed #f4e6a7aa;outline-offset:3px;cursor:text}
+body.author-mode .post img{cursor:pointer;outline:2px dashed transparent;outline-offset:2px}
+body.author-mode .post img.selected-photo{outline:3px solid var(--butter);outline-offset:3px}
+body.author-mode .post.photo-selected{box-shadow:0 0 0 3px var(--butter),0 14px 30px #4d0e2055;z-index:4}
+.author-toolbar #photoTools{background:#fff8df55;padding:10px;border:1px solid #941d3844;border-radius:8px}
+.author-toolbar select{font:11px "DM Sans",sans-serif}
+body.author-mode .post{cursor:default}
+.publications{margin:55px 0 42px;border-top:1px solid #e9d99a66;padding-top:30px}
+.publications-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;align-items:start}
+.publication{background:var(--paper);color:var(--ink);padding:10px 10px 14px;box-shadow:0 9px 22px #4d0e2040;position:relative;transform:rotate(var(--r,0deg))}
+.publication img{display:block;width:100%;max-height:300px;object-fit:cover}
+.publication p{font:italic 15px/1.45 "Playfair Display",serif;margin:9px 3px 2px}
+.publication .delete-publication{display:none;margin:10px 3px 0;border-color:var(--cherry);color:var(--cherry)}
+body.author-mode .publication .delete-publication{display:inline-block}
+.publication-text{min-height:130px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--butter);color:var(--cherry-dark);padding:20px;font:italic 22px/1.3 "Playfair Display",serif}
+.author-publish{display:none;margin:24px 0;padding:18px;background:#7e1830;color:var(--butter)}
+body.author-mode .author-publish{display:block}
+.author-publish label{display:block;font:10px "DM Mono",monospace;margin:10px 0 6px}
+.author-publish input,.author-publish textarea{margin-bottom:5px}
+.author-publish button{margin-top:8px}
+@media(max-width:600px){.author-toolbar{padding:10px}.toolbar-row{gap:6px}.author-toolbar select,.author-toolbar input[type=text]{max-width:110px}.publications-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+</style>
+</head>
+<body>
+<div class="topline"><span>Um diário pessoal · Desde 2026</span><span>Fotografias / pensamentos / lembranças</span></div>
+<header class="hero">
+  <div class="eyebrow">bem-vindos ao meu pequeno mundo</div>
+  <div class="hero-note note-left">uma coleção de pequenas coisas ♡</div>
+  <h1>Mélodie A. Moreau</h1>
+  <p class="tagline">Fragmentos de uma vida comum.</p>
+  <div class="stamp">anotações<br>de<br>algum lugar</div>
+  <div class="hero-note note-right">ter tempo<br>para observar</div>
+</header>
+<nav class="nav"><a href="#souvenirs">O diário</a><a href="#apropos">Sobre mim</a><a href="#recados">Deixe um recado</a></nav>
+<main>
+  <div class="section-head" id="souvenirs"><h2>Algumas lembranças...</h2><span>01 — 05 / O MURAL</span></div>
+  <section class="collage">
+    <figure class="post p1"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=85" alt="Flores em luz suave"><figcaption>As flores sabem esperar.</figcaption><span class="date">PRIMAVERA · 2026</span></figure>
+    <figure class="post p2"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=85" alt="Paisagem ao amanhecer"><figcaption>um lugar para respirar.</figcaption><span class="date">UMA MANHÃ TRANQUILA</span></figure>
+    <figure class="post p3"><img src="https://images.unsplash.com/photo-1455390582262-044cdead?auto=format&fit=crop&w=900&q=85" onerror="this.src='https://images.unsplash.com/photo-1455390582262-044cdead?auto=format&fit=crop&w=900&q=85'" alt="Caderno e escrita"><figcaption>Cartas que talvez nunca sejam enviadas.</figcaption><span class="date">ANOTAÇÕES PESSOAIS</span></figure>
+    <div class="quote p4">“A vida também acontece nas pequenas coisas.”</div>
+    <figure class="post p5"><img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1200&q=85" alt="Café e flores"><figcaption>Um domingo, café e nada a provar.</figcaption><span class="date">DOMINGO</span></figure>
+  </section>
+  <p class="caption">Nem tudo precisa ser extraordinário para merecer ser lembrado. Às vezes, basta uma luz bonita na janela, uma música ao fundo ou uma tarde que gostaríamos de guardar.</p>
+  <section class="lower">
+    <div class="panel" id="apropos"><h3>Um pouco de mim...</h3><p>Este é um pequeno arquivo de coisas que chamaram minha atenção: imagens, palavras, lugares e instantes. Um espaço para observar o mundo com calma.</p><p><em>Seja bem-vindo. Fique à vontade para passear.</em></p></div>
+    <div class="panel" id="recados"><h3>Deixe um recado ♡</h3><p>Deixe um comentário usando o nome ou apelido que quiser.</p>
+      <div class="interaction">
+        <button id="like">♡ <span id="likes">0</span> curtidas</button>
+        <form id="commentForm">
+          <label for="nickname">SEU NOME OU APELIDO</label><input id="nickname" maxlength="30" placeholder="Como quer aparecer?" required>
+          <label for="message">SEU COMENTÁRIO</label><textarea id="message" maxlength="400" placeholder="Escreva um pequeno recado..." required></textarea>
+          <button type="submit" style="margin-top:10px">Publicar comentário</button>
+        </form>
+        <div class="comments" id="comments"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<button class="admin-entry" id="adminOpen" type="button">✎ Área da autora</button>
+<div class="author-login" id="authorLogin" aria-hidden="true">
+ <div class="login-box">
+  <h2>Meu cantinho ♡</h2>
+  <p>Entre para editar o site inteiro. As alterações ficam salvas neste navegador.</p>
+  <label for="adminPassword">SENHA DA AUTORA</label>
+  <input id="adminPassword" type="password" autocomplete="current-password" placeholder="Digite sua senha">
+  <p id="loginMessage" style="font-size:12px;line-height:1.5"></p>
+  <div class="admin-actions"><button id="loginButton" type="button">Entrar</button><button id="loginClose" type="button">Cancelar</button></div>
+ </div>
+</div>
+<div class="author-toolbar" id="authorToolbar">
+ <div class="toolbar-row">
+  <strong>✎ MODO AUTORA</strong>
+  <span id="selectionHelp">Toque em uma foto para selecioná-la; depois troque a imagem e ajuste o tamanho.</span>
+  <button id="finishEditing" type="button">Concluir edição</button>
+  <button id="changePasswordButton" type="button">Trocar senha</button>
+ </div>
+ <div class="toolbar-row" id="photoTools" style="display:none;margin-top:10px">
+  <strong>FOTO SELECIONADA</strong>
+  <button id="replacePhoto" type="button">Escolher outra imagem</button>
+  <label>Largura <select id="photoWidth"><option value="1">Pequena</option><option value="2">Média</option><option value="3">Larga</option></select></label>
+  <label>Altura <select id="photoHeight"><option value="1">Baixa</option><option value="2">Média</option><option value="3">Alta</option></select></label>
+  <label>Enquadramento <select id="photoFit"><option value="cover">Preencher o quadro</option><option value="contain">Mostrar imagem inteira</option></select></label>
+  <label>Legenda <input id="photoCaption" type="text" maxlength="120" placeholder="Legenda da foto"></label>
+  <button id="savePhotoSettings" type="button">Salvar foto</button>
+  <input id="photoFile" type="file" accept="image/*" hidden>
+ </div>
+ <div class="toolbar-row" style="margin-top:10px">
+  <button id="changePasswordConfirm" type="button" style="display:none">Confirmar nova senha</button>
+  <input id="newPassword" type="password" minlength="6" placeholder="Nova senha (6+ caracteres)" style="display:none;max-width:220px">
+ </div>
+</div>
+<section class="publications" id="publications">
+ <div class="section-head"><h2>Pequenos registros...</h2><span>PUBLICAÇÕES</span></div>
+ <div class="publications-grid" id="publicationsGrid"></div>
+ <div class="author-publish" id="authorPublish">
+  <h3 style="font:italic 24px 'Playfair Display',serif;margin:0 0 8px">Compartilhar uma lembrança</h3>
+  <label for="publicationImage">FOTO (OPCIONAL)</label><input id="publicationImage" type="file" accept="image/*">
+  <label for="publicationText">TEXTO / LEGENDA</label><textarea id="publicationText" maxlength="600" placeholder="O que você quer registrar?"></textarea>
+  <button id="publishButton" type="button">Publicar</button>
+  <p style="font-size:11px;line-height:1.5">Depois de publicada, a lembrança não poderá ser editada — somente excluída.</p>
+ </div>
+</section>
+<footer>FEITO COM UM POUCO DE CARINHO · MÉLODIE A. MOREAU · ♡</footer>
+<script>
+// Curtidas e comentários públicos (armazenados neste navegador nesta versão demonstrativa).
+const likeBtn=document.getElementById('like'), likesEl=document.getElementById('likes');
+let likes=Number(localStorage.getItem('melodie-likes')||0);likesEl.textContent=likes;
+likeBtn.addEventListener('click',()=>{likes++;localStorage.setItem('melodie-likes',likes);likesEl.textContent=likes;});
+const form=document.getElementById('commentForm'), comments=document.getElementById('comments');
+let saved=JSON.parse(localStorage.getItem('melodie-comments')||'[]');
+function renderComments(){comments.innerHTML='';saved.slice().reverse().forEach(c=>{const d=document.createElement('div');d.className='comment';const b=document.createElement('strong');b.textContent=c.name+' ';const t=document.createElement('span');t.textContent=c.text;d.append(b,t);comments.append(d);});}
+form.addEventListener('submit',e=>{e.preventDefault();saved.push({name:document.getElementById('nickname').value.trim(),text:document.getElementById('message').value.trim()});localStorage.setItem('melodie-comments',JSON.stringify(saved));form.reset();renderComments();});renderComments();
+
+const $=id=>document.getElementById(id);
+const loginBox=$('authorLogin'), toolbar=$('authorToolbar');
+const defaultText={tagline:document.querySelector('.tagline').textContent,intro:document.querySelector('#apropos p').textContent,caption:document.querySelector('.caption').textContent};
+let siteText=JSON.parse(localStorage.getItem('melodie-site-text')||'null')||defaultText;
+let customText=JSON.parse(localStorage.getItem('melodie-custom-text')||'{}');
+let photoSettings=JSON.parse(localStorage.getItem('melodie-photo-settings')||'{}');
+let publications=JSON.parse(localStorage.getItem('melodie-publications')||'null');
+// Compatibilidade: lembranças adicionadas na versão anterior viram publicações já feitas.
+if(!publications){publications=JSON.parse(localStorage.getItem('melodie-extra-posts')||'[]').map(p=>({type:'image',image:p.image,text:p.caption||''}));localStorage.setItem('melodie-publications',JSON.stringify(publications));}
+let selectedPhoto=null;
+const editableSelectors=['h1','.tagline','.hero-note','.eyebrow','.stamp','.topline span','.nav a','.section-head h2','.section-head span','.quote','.caption','#apropos h3','#apropos p','#apropos p em','#recados h3','#recados>p','footer'];
+function assignEditableKeys(){let n=0;editableSelectors.forEach(sel=>document.querySelectorAll(sel).forEach(el=>{if(el.closest('.publications'))return;el.dataset.editKey='t'+(n++);}));}
+assignEditableKeys();
+function applyStoredText(){
+ document.querySelector('.tagline').textContent=siteText.tagline;
+ document.querySelector('#apropos p').textContent=siteText.intro;
+ document.querySelector('.caption').textContent=siteText.caption;
+ Object.entries(customText).forEach(([key,value])=>{const el=document.querySelector(`[data-edit-key="${key}"]`);if(el)el.textContent=value;});
+}
+applyStoredText();
+async function hashPassword(value){const bytes=new TextEncoder().encode(value);const digest=await crypto.subtle.digest('SHA-256',bytes);return Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,'0')).join('');}
+function showLogin(){loginBox.classList.add('open');loginBox.setAttribute('aria-hidden','false');$('adminPassword').value='';$('loginMessage').textContent=localStorage.getItem('melodie-admin-hash')?'Digite sua senha.':'Crie sua senha para começar (mínimo de 6 caracteres).';}
+$('adminOpen').addEventListener('click',showLogin);
+$('loginClose').addEventListener('click',()=>{loginBox.classList.remove('open');});
+$('loginButton').addEventListener('click',async()=>{
+ const value=$('adminPassword').value;if(value.length<6){$('loginMessage').textContent='Use uma senha com pelo menos 6 caracteres.';return;}
+ const stored=localStorage.getItem('melodie-admin-hash'),hash=await hashPassword(value);
+ if(!stored){localStorage.setItem('melodie-admin-hash',hash);enterAuthorMode();}
+ else if(hash===stored){enterAuthorMode();}
+ else{$('loginMessage').textContent='Senha incorreta. Tente novamente.';}
+});
+function enterAuthorMode(){loginBox.classList.remove('open');toolbar.classList.add('active');document.body.classList.add('author-mode');$('adminOpen').style.display='none';enableTextEditing();enablePhotoEditing();renderPublications();}
+function leaveAuthorMode(){document.body.classList.remove('author-mode');toolbar.classList.remove('active');$('adminOpen').style.display='block';document.querySelectorAll('[contenteditable="true"]').forEach(el=>el.removeAttribute('contenteditable'));document.querySelectorAll('.selected-photo').forEach(el=>el.classList.remove('selected-photo'));selectedPhoto=null;$('photoTools').style.display='none';}
+$('finishEditing').addEventListener('click',leaveAuthorMode);
+function enableTextEditing(){
+ assignEditableKeys();
+ document.querySelectorAll('[data-edit-key]').forEach(el=>{el.setAttribute('contenteditable','true');if(el.dataset.saveListener!=='yes'){el.addEventListener('input',()=>{customText[el.dataset.editKey]=el.textContent;localStorage.setItem('melodie-custom-text',JSON.stringify(customText));});el.dataset.saveListener='yes';}});
+ // Os três campos de texto da versão anterior continuam sincronizados.
+ const tagline=document.querySelector('.tagline'),intro=document.querySelector('#apropos p'),caption=document.querySelector('.caption');
+ tagline.addEventListener('input',()=>{siteText.tagline=tagline.textContent;localStorage.setItem('melodie-site-text',JSON.stringify(siteText));});
+ intro.addEventListener('input',()=>{siteText.intro=intro.textContent;localStorage.setItem('melodie-site-text',JSON.stringify(siteText));});
+ caption.addEventListener('input',()=>{siteText.caption=caption.textContent;localStorage.setItem('melodie-site-text',JSON.stringify(siteText));});
+}
+function enablePhotoEditing(){
+ document.querySelectorAll('.collage .post img').forEach((img,index)=>{
+  img.dataset.photoId='photo-'+index;const post=img.closest('.post');
+  if(post.dataset.photoListener!=='yes'){
+   post.addEventListener('click',e=>{if(!document.body.classList.contains('author-mode'))return;if(e.target.closest('figcaption'))return;e.preventDefault();selectPhoto(img);});
+   post.dataset.photoListener='yes';
+  }
+  applyPhotoSettings(img);
+ });
+}
+function applyPhotoSettings(img){
+ const s=photoSettings[img.dataset.photoId];if(!s)return;const post=img.closest('.post');
+ if(s.width)post.style.gridColumn=`span ${s.width}`;if(s.height)post.style.gridRow=`span ${s.height}`;
+ if(s.caption!==undefined){const cap=post.querySelector('figcaption');if(cap)cap.textContent=s.caption;}
+ if(s.image)img.src=s.image;img.style.objectFit=s.fit||'cover';
+}
+function selectPhoto(img){
+ document.querySelectorAll('.selected-photo').forEach(x=>x.classList.remove('selected-photo'));
+ document.querySelectorAll('.photo-selected').forEach(x=>x.classList.remove('photo-selected'));
+ img.classList.add('selected-photo');img.closest('.post').classList.add('photo-selected');selectedPhoto=img;
+ $('photoTools').style.display='flex';$('selectionHelp').textContent='Foto selecionada! Escolha outra imagem ou ajuste largura e altura.';
+ const id=img.dataset.photoId,s=photoSettings[id]||{},post=img.closest('.post');
+ $('photoWidth').value=String(s.width||((post.classList.contains('p1')||post.classList.contains('p5'))?2:1));
+ $('photoHeight').value=String(s.height||((post.classList.contains('p2')||post.classList.contains('p3'))?2:1));
+ $('photoFit').value=s.fit||'cover';$('photoCaption').value=post.querySelector('figcaption')?.textContent||'';
+}
+$('replacePhoto').addEventListener('click',()=>{if(selectedPhoto)$('photoFile').click();else alert('Primeiro toque na foto que deseja trocar.');});
+$('photoFile').addEventListener('change',()=>{
+ const file=$('photoFile').files[0];if(!file||!selectedPhoto)return;
+ if(!file.type.startsWith('image/')){alert('Escolha um arquivo de imagem.');return;}
+ if(file.size>5_000_000){alert('Escolha uma imagem de até 5 MB.');return;}
+ const reader=new FileReader();reader.onload=()=>{const id=selectedPhoto.dataset.photoId;photoSettings[id]={...(photoSettings[id]||{}),image:reader.result};selectedPhoto.src=reader.result;try{localStorage.setItem('melodie-photo-settings',JSON.stringify(photoSettings));}catch(e){alert('A imagem é grande demais para o armazenamento deste navegador. Tente uma foto menor.');}};
+ reader.readAsDataURL(file);$('photoFile').value='';
+});
+$('savePhotoSettings').addEventListener('click',()=>{
+ if(!selectedPhoto)return;const id=selectedPhoto.dataset.photoId,post=selectedPhoto.closest('.post'),caption=$('photoCaption').value;
+ const width=Number($('photoWidth').value),height=Number($('photoHeight').value),fit=$('photoFit').value;
+ post.style.gridColumn=`span ${width}`;post.style.gridRow=`span ${height}`;const cap=post.querySelector('figcaption');if(cap)cap.textContent=caption;
+ selectedPhoto.style.objectFit=fit;photoSettings[id]={...(photoSettings[id]||{}),width,height,fit,caption};localStorage.setItem('melodie-photo-settings',JSON.stringify(photoSettings));alert('Imagem e proporções atualizadas! ♡');
+});
+$('changePasswordButton').addEventListener('click',()=>{$('newPassword').style.display='inline-block';$('changePasswordConfirm').style.display='inline-block';});
+$('changePasswordConfirm').addEventListener('click',async()=>{const v=$('newPassword').value;if(v.length<6){alert('A nova senha precisa ter pelo menos 6 caracteres.');return;}localStorage.setItem('melodie-admin-hash',await hashPassword(v));$('newPassword').value='';$('newPassword').style.display='none';$('changePasswordConfirm').style.display='none';alert('Senha alterada neste navegador.');});
+function renderPublications(){const grid=$('publicationsGrid');grid.innerHTML='';publications.forEach((p,index)=>{const card=document.createElement('article');card.className='publication';card.style.setProperty('--r',`${index%2===0?'-0.8':'0.9'}deg`);if(p.type==='image'&&p.image){const img=document.createElement('img');img.src=p.image;img.alt='Publicação';card.append(img);}else{const quote=document.createElement('div');quote.className='publication-text';quote.textContent=p.text;card.append(quote);}if(p.type==='image'&&p.text){const caption=document.createElement('p');caption.textContent=p.text;card.append(caption);}if(document.body.classList.contains('author-mode')){const del=document.createElement('button');del.className='delete-publication';del.textContent='Excluir publicação';del.addEventListener('click',()=>{if(confirm('Excluir esta publicação?')){publications.splice(index,1);localStorage.setItem('melodie-publications',JSON.stringify(publications));renderPublications();}});card.append(del);}grid.append(card);});}
+$('publishButton').addEventListener('click',()=>{const file=$('publicationImage').files[0],text=$('publicationText').value.trim();if(!file&&!text){alert('Adicione uma foto ou escreva um texto.');return;}if(file&&(!file.type.startsWith('image/')||file.size>2_000_000)){alert('Escolha uma imagem de até 2 MB.');return;}const save=image=>{publications.push({type:image?'image':'text',image:image||'',text});try{localStorage.setItem('melodie-publications',JSON.stringify(publications));renderPublications();$('publicationImage').value='';$('publicationText').value='';}catch(e){publications.pop();alert('O armazenamento deste navegador está cheio.');}};if(file){const reader=new FileReader();reader.onload=()=>save(reader.result);reader.readAsDataURL(file);}else save('');});
+renderPublications();
+</script>
+</body>
+</html>
